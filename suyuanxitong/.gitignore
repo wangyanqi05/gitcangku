@@ -1,0 +1,25 @@
+# 依赖与构建产物
+node_modules/
+dist/
+build/
+*.log
+npm-debug.log*
+
+# 编辑器 / 系统 / 本地工具
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.workbuddy/
+*.miora
+
+# 界面预览截图（仅本地演示用）
+jiemian-yulan*.png
+
+# 运行期自动生成：角色私钥、公钥白名单、账本与业务数据
+# 首次启动 backend 会自动生成一对新密钥并同步白名单，不上传含私钥的文件
+backend/keys/jueseMiyao.json
+blockchain/keys/gongyaoBaimingdan.json
+backend/data/*.json
+backend/uploads/*
+blockchain/data/chain-*.json
