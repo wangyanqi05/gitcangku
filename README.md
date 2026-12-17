@@ -1,15 +1,15 @@
-# 区块链可视化项目（qukualianshixian/）
+# 区块链可视化项目（blockchaindemo + frontend）
 
-本仓库只放第一次课程作业：简易区块链 + P2P 网络 + Vue 可视化前端，代码在顶层目录 `qukualianshixian/` 下（内含 `blockchaindemo/`、`frontend/`）。
+本仓库只放第一次课程作业：简易区块链 + P2P 网络 + Vue 可视化前端，后端 `blockchaindemo/`、前端 `frontend/` 都在仓库根目录。
 
 ## 运行步骤
 
-以下命令均从**仓库根目录**执行；如果已经 `cd qukualianshixian` 进去了，去掉路径前缀即可。
+以下命令均从**仓库根目录**执行。
 
-### 1. 启动后端（qukualianshixian/blockchaindemo）
+### 1. 启动后端（blockchaindemo）
 
 ```bash
-cd qukualianshixian/blockchaindemo
+cd blockchaindemo
 npm install     # 第一次运行需要
 node index.js
 ```
@@ -22,10 +22,10 @@ api 3001       # 启动 HTTP API，前端靠它取数据
 mine 'hello'   # 挖一个测试区块
 ```
 
-### 2. 启动前端（qukualianshixian/frontend）
+### 2. 启动前端（frontend）
 
 ```bash
-cd qukualianshixian/frontend
+cd frontend
 npm install     # 第一次运行需要
 npm run dev
 ```
